@@ -1,0 +1,31 @@
+{
+  "snapshot_date": "2026-12-01",
+  "sources": {
+    "FINMIND_INSTITUTIONAL": {
+      "status": "NO_DATA",
+      "fetched_at": null,
+      "error_message": null
+    },
+    "FINMIND_PRICE": {
+      "status": "NO_DATA",
+      "fetched_at": null,
+      "error_message": null
+    },
+    "FINMIND_BALANCE_SHEET": {
+      "status": "OK",
+      "fetched_at": "2026-12-01T00:53:39.251806+00:00",
+      "error_message": null
+    },
+    "FINMIND_MARKET": {
+      "status": "NO_DATA",
+      "fetched_at": null,
+      "error_message": null
+    },
+    "ISSUER_PCF": {
+      "status": "OK",
+      "fetched_at": "2026-12-01T00:54:06.693517+00:00",
+      "error_message": null
+    }
+  },
+  "is_trading_day": true
+}
