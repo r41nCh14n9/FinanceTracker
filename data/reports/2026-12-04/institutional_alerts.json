@@ -1,0 +1,82 @@
+[
+  {
+    "scope": "MARKET",
+    "trigger_type": "MARKET_FOREIGN",
+    "stock_id": null,
+    "estimated_amount": -41218359239,
+    "market_cap_tier": null,
+    "volume_ratio_pct": null
+  },
+  {
+    "scope": "MARKET",
+    "trigger_type": "MARKET_TRUST",
+    "stock_id": null,
+    "estimated_amount": 7405251221,
+    "market_cap_tier": null,
+    "volume_ratio_pct": null
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_AND_AMOUNT",
+    "stock_id": "2330",
+    "estimated_amount": -17670784060,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 26.926726939124567
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "TIERED_AMOUNT",
+    "stock_id": "3026",
+    "estimated_amount": -1208098010,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 12.304535917207483
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2882",
+    "estimated_amount": -1247858224,
+    "market_cap_tier": null,
+    "volume_ratio_pct": 26.45004125643822
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2634",
+    "estimated_amount": 37127951,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 31.06975814429751
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "8222",
+    "estimated_amount": 1114395,
+    "market_cap_tier": "SMALL",
+    "volume_ratio_pct": 23.099542847442006
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2324",
+    "estimated_amount": -266296415,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 25.3217188602552
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2356",
+    "estimated_amount": -127001567,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 23.17480073330084
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "3376",
+    "estimated_amount": -72391253,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 31.59698241308289
+  }
+]
