@@ -1,0 +1,12 @@
+[
+  {
+    "event_date": "2026-12-08",
+    "etf_id": "00992A",
+    "component_stock_id": "3661",
+    "component_name": "世芯-KY",
+    "event_type": "REBALANCE",
+    "prev_shares": 266000,
+    "curr_shares": 366000,
+    "change_pct": 37.59398496240601
+  }
+]
