@@ -72,13 +72,6 @@
   {
     "snapshot_date": "2026-12-08",
     "etf_id": "00878",
-    "component_stock_id": "8299",
-    "component_name": "群聯                          ",
-    "holding_shares": 9953000
-  },
-  {
-    "snapshot_date": "2026-12-08",
-    "etf_id": "00878",
     "component_stock_id": "3711",
     "component_name": "日月光投控",
     "holding_shares": 32031000
@@ -93,30 +86,9 @@
   {
     "snapshot_date": "2026-12-08",
     "etf_id": "00878",
-    "component_stock_id": "4958",
-    "component_name": "臻鼎-KY",
-    "holding_shares": 44051000
-  },
-  {
-    "snapshot_date": "2026-12-08",
-    "etf_id": "00878",
-    "component_stock_id": "2885",
-    "component_name": "元大金",
-    "holding_shares": 262016056
-  },
-  {
-    "snapshot_date": "2026-12-08",
-    "etf_id": "00878",
-    "component_stock_id": "2880",
-    "component_name": "華南金",
-    "holding_shares": 387531250
-  },
-  {
-    "snapshot_date": "2026-12-08",
-    "etf_id": "00878",
-    "component_stock_id": "2890",
-    "component_name": "永豐金",
-    "holding_shares": 403544000
+    "component_stock_id": "8299",
+    "component_name": "群聯                          ",
+    "holding_shares": 9953000
   },
   {
     "snapshot_date": "2026-12-08",
@@ -128,9 +100,37 @@
   {
     "snapshot_date": "2026-12-08",
     "etf_id": "00878",
+    "component_stock_id": "2880",
+    "component_name": "華南金",
+    "holding_shares": 387531250
+  },
+  {
+    "snapshot_date": "2026-12-08",
+    "etf_id": "00878",
+    "component_stock_id": "2885",
+    "component_name": "元大金",
+    "holding_shares": 262016056
+  },
+  {
+    "snapshot_date": "2026-12-08",
+    "etf_id": "00878",
+    "component_stock_id": "4958",
+    "component_name": "臻鼎-KY",
+    "holding_shares": 44051000
+  },
+  {
+    "snapshot_date": "2026-12-08",
+    "etf_id": "00878",
     "component_stock_id": "2887",
     "component_name": "台新新光金",
     "holding_shares": 476466270
+  },
+  {
+    "snapshot_date": "2026-12-08",
+    "etf_id": "00878",
+    "component_stock_id": "2890",
+    "component_name": "永豐金",
+    "holding_shares": 403544000
   },
   {
     "snapshot_date": "2026-12-08",
@@ -149,16 +149,16 @@
   {
     "snapshot_date": "2026-12-08",
     "etf_id": "00878",
-    "component_stock_id": "2881",
-    "component_name": "富邦金",
-    "holding_shares": 110615945
+    "component_stock_id": "2892",
+    "component_name": "第一金",
+    "holding_shares": 396428000
   },
   {
     "snapshot_date": "2026-12-08",
     "etf_id": "00878",
-    "component_stock_id": "2892",
-    "component_name": "第一金",
-    "holding_shares": 378821000
+    "component_stock_id": "2881",
+    "component_name": "富邦金",
+    "holding_shares": 110615945
   },
   {
     "snapshot_date": "2026-12-08",
