@@ -1,0 +1,12 @@
+[
+  {
+    "event_date": "2026-12-11",
+    "etf_id": "00992A",
+    "component_stock_id": "8210",
+    "component_name": "勤誠",
+    "event_type": "REBALANCE",
+    "prev_shares": 650000,
+    "curr_shares": 450000,
+    "change_pct": -30.76923076923077
+  }
+]
