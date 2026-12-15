@@ -1,0 +1,42 @@
+[
+  {
+    "scope": "MARKET",
+    "trigger_type": "MARKET_TRUST",
+    "stock_id": null,
+    "estimated_amount": -21399049116,
+    "market_cap_tier": null,
+    "volume_ratio_pct": null
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_AND_AMOUNT",
+    "stock_id": "2330",
+    "estimated_amount": -17782870000,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 25.329915191809953
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "3680",
+    "estimated_amount": -114938208,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 36.97842464455399
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2645",
+    "estimated_amount": -64757070,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 28.353767654902136
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2324",
+    "estimated_amount": -163189063,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 34.679238043972525
+  }
+]

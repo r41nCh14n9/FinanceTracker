@@ -1,0 +1,352 @@
+[
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00919",
+    "component_stock_id": "4763",
+    "component_name": "材料*-KY",
+    "event_type": "REBALANCE",
+    "prev_shares": 39000000,
+    "curr_shares": 34300000,
+    "change_pct": -12.051282051282051
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00919",
+    "component_stock_id": "3293",
+    "component_name": "鈊象",
+    "event_type": "REBALANCE",
+    "prev_shares": 12550000,
+    "curr_shares": 10350000,
+    "change_pct": -17.52988047808765
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00919",
+    "component_stock_id": "2379",
+    "component_name": "瑞昱",
+    "event_type": "REBALANCE",
+    "prev_shares": 24210000,
+    "curr_shares": 19810000,
+    "change_pct": -18.174308137133416
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00919",
+    "component_stock_id": "2618",
+    "component_name": "長榮航",
+    "event_type": "REBALANCE",
+    "prev_shares": 274954000,
+    "curr_shares": 227954000,
+    "change_pct": -17.09376841217076
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "2368",
+    "component_name": "金像電子",
+    "event_type": "DELETION",
+    "prev_shares": 359000,
+    "curr_shares": 0,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "4958",
+    "component_name": "臻鼎-KY",
+    "event_type": "DELETION",
+    "prev_shares": 450000,
+    "curr_shares": 0,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "1476",
+    "component_name": "儒鴻企業",
+    "event_type": "REBALANCE",
+    "prev_shares": 320000,
+    "curr_shares": 270000,
+    "change_pct": -15.625
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "2609",
+    "component_name": "陽明海運",
+    "event_type": "ADDITION",
+    "prev_shares": 0,
+    "curr_shares": 1000,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "2610",
+    "component_name": "中華航空",
+    "event_type": "ADDITION",
+    "prev_shares": 0,
+    "curr_shares": 1000,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "2912",
+    "component_name": "統一超商",
+    "event_type": "ADDITION",
+    "prev_shares": 0,
+    "curr_shares": 1000,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "6505",
+    "component_name": "台塑石化",
+    "event_type": "DELETION",
+    "prev_shares": 8000,
+    "curr_shares": 0,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "2615",
+    "component_name": "萬海航運",
+    "event_type": "ADDITION",
+    "prev_shares": 0,
+    "curr_shares": 1000,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "2313",
+    "component_name": "華通電腦",
+    "event_type": "REBALANCE",
+    "prev_shares": 700000,
+    "curr_shares": 1900000,
+    "change_pct": 171.42857142857142
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "2317",
+    "component_name": "鴻海精密",
+    "event_type": "REBALANCE",
+    "prev_shares": 250000,
+    "curr_shares": 5000,
+    "change_pct": -98.0
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "1477",
+    "component_name": "聚陽實業",
+    "event_type": "REBALANCE",
+    "prev_shares": 500000,
+    "curr_shares": 400000,
+    "change_pct": -20.0
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "3231",
+    "component_name": "緯創資通",
+    "event_type": "REBALANCE",
+    "prev_shares": 350000,
+    "curr_shares": 7000,
+    "change_pct": -98.0
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "3665",
+    "component_name": "貿聯-KY",
+    "event_type": "DELETION",
+    "prev_shares": 100000,
+    "curr_shares": 0,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "2382",
+    "component_name": "廣達電腦",
+    "event_type": "REBALANCE",
+    "prev_shares": 200000,
+    "curr_shares": 4000,
+    "change_pct": -98.0
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00991A",
+    "component_stock_id": "2395",
+    "component_name": "研華股份",
+    "event_type": "REBALANCE",
+    "prev_shares": 250000,
+    "curr_shares": 500000,
+    "change_pct": 100.0
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00992A",
+    "component_stock_id": "2368",
+    "component_name": "金像電",
+    "event_type": "REBALANCE",
+    "prev_shares": 1178000,
+    "curr_shares": 785000,
+    "change_pct": -33.3616298811545
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00992A",
+    "component_stock_id": "2408",
+    "component_name": "南亞科",
+    "event_type": "DELETION",
+    "prev_shares": 1296000,
+    "curr_shares": 0,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00992A",
+    "component_stock_id": "2308",
+    "component_name": "台達電",
+    "event_type": "REBALANCE",
+    "prev_shares": 350000,
+    "curr_shares": 233000,
+    "change_pct": -33.42857142857143
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00992A",
+    "component_stock_id": "2376",
+    "component_name": "技嘉",
+    "event_type": "DELETION",
+    "prev_shares": 505000,
+    "curr_shares": 0,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "6526",
+    "component_name": "達發科技",
+    "event_type": "REBALANCE",
+    "prev_shares": 377000,
+    "curr_shares": 717000,
+    "change_pct": 90.18567639257294
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "1216",
+    "component_name": "統一企業",
+    "event_type": "DELETION",
+    "prev_shares": 1419000,
+    "curr_shares": 0,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "2027",
+    "component_name": "大成不銹鋼工業",
+    "event_type": "REBALANCE",
+    "prev_shares": 2615000,
+    "curr_shares": 761000,
+    "change_pct": -70.89866156787762
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "2603",
+    "component_name": "長榮海運",
+    "event_type": "REBALANCE",
+    "prev_shares": 462000,
+    "curr_shares": 92000,
+    "change_pct": -80.08658008658008
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "2610",
+    "component_name": "中華航空",
+    "event_type": "REBALANCE",
+    "prev_shares": 5533000,
+    "curr_shares": 1050000,
+    "change_pct": -81.0229531899512
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "3017",
+    "component_name": "奇鋐科技",
+    "event_type": "REBALANCE",
+    "prev_shares": 165000,
+    "curr_shares": 226000,
+    "change_pct": 36.96969696969697
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "8996",
+    "component_name": "高力熱處理工業",
+    "event_type": "REBALANCE",
+    "prev_shares": 160000,
+    "curr_shares": 384000,
+    "change_pct": 140.0
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "3081",
+    "component_name": "聯亞光電工業",
+    "event_type": "REBALANCE",
+    "prev_shares": 325000,
+    "curr_shares": 389000,
+    "change_pct": 19.692307692307693
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "2313",
+    "component_name": "華通電腦",
+    "event_type": "ADDITION",
+    "prev_shares": 0,
+    "curr_shares": 1583000,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "1101",
+    "component_name": "臺灣水泥",
+    "event_type": "REBALANCE",
+    "prev_shares": 8879000,
+    "curr_shares": 1938000,
+    "change_pct": -78.17321770469647
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "3711",
+    "component_name": "日月光投資控股",
+    "event_type": "REBALANCE",
+    "prev_shares": 1659000,
+    "curr_shares": 1889000,
+    "change_pct": 13.863773357444241
+  },
+  {
+    "event_date": "2026-12-15",
+    "etf_id": "00985A",
+    "component_stock_id": "2609",
+    "component_name": "陽明海運",
+    "event_type": "REBALANCE",
+    "prev_shares": 2096000,
+    "curr_shares": 403000,
+    "change_pct": -80.77290076335878
+  }
+]
