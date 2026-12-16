@@ -1,0 +1,82 @@
+[
+  {
+    "event_date": "2026-12-16",
+    "etf_id": "00919",
+    "component_stock_id": "3293",
+    "component_name": "鈊象",
+    "event_type": "REBALANCE",
+    "prev_shares": 10350000,
+    "curr_shares": 9200000,
+    "change_pct": -11.11111111111111
+  },
+  {
+    "event_date": "2026-12-16",
+    "etf_id": "00919",
+    "component_stock_id": "2379",
+    "component_name": "瑞昱",
+    "event_type": "REBALANCE",
+    "prev_shares": 19810000,
+    "curr_shares": 17610000,
+    "change_pct": -11.10550227158001
+  },
+  {
+    "event_date": "2026-12-16",
+    "etf_id": "00919",
+    "component_stock_id": "4763",
+    "component_name": "材料*-KY",
+    "event_type": "REBALANCE",
+    "prev_shares": 34300000,
+    "curr_shares": 30800000,
+    "change_pct": -10.204081632653061
+  },
+  {
+    "event_date": "2026-12-16",
+    "etf_id": "00919",
+    "component_stock_id": "2618",
+    "component_name": "長榮航",
+    "event_type": "REBALANCE",
+    "prev_shares": 227954000,
+    "curr_shares": 202954000,
+    "change_pct": -10.967124946261087
+  },
+  {
+    "event_date": "2026-12-16",
+    "etf_id": "00992A",
+    "component_stock_id": "3491",
+    "component_name": "昇達科",
+    "event_type": "REBALANCE",
+    "prev_shares": 360000,
+    "curr_shares": 598000,
+    "change_pct": 66.11111111111111
+  },
+  {
+    "event_date": "2026-12-16",
+    "etf_id": "00992A",
+    "component_stock_id": "2368",
+    "component_name": "金像電",
+    "event_type": "REBALANCE",
+    "prev_shares": 785000,
+    "curr_shares": 392000,
+    "change_pct": -50.06369426751592
+  },
+  {
+    "event_date": "2026-12-16",
+    "etf_id": "00992A",
+    "component_stock_id": "2454",
+    "component_name": "聯發科",
+    "event_type": "REBALANCE",
+    "prev_shares": 371000,
+    "curr_shares": 471000,
+    "change_pct": 26.954177897574123
+  },
+  {
+    "event_date": "2026-12-16",
+    "etf_id": "00992A",
+    "component_stock_id": "2308",
+    "component_name": "台達電",
+    "event_type": "REBALANCE",
+    "prev_shares": 233000,
+    "curr_shares": 116000,
+    "change_pct": -50.21459227467812
+  }
+]
