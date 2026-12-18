@@ -1,0 +1,552 @@
+[
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "1597",
+    "stock_name": "直得",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 127.5,
+    "prev_close_price": 116.0,
+    "change_pct": 9.91
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "2344",
+    "stock_name": "華邦電",
+    "market": "TWSE",
+    "limit_type": "DOWN",
+    "close_price": 101.5,
+    "prev_close_price": 112.5,
+    "change_pct": -9.78
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "2348",
+    "stock_name": "海悅",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 58.1,
+    "prev_close_price": 52.9,
+    "change_pct": 9.83
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "2359",
+    "stock_name": "所羅門",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 116.0,
+    "prev_close_price": 105.5,
+    "change_pct": 9.95
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "2365",
+    "stock_name": "昆盈",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 25.4,
+    "prev_close_price": 23.1,
+    "change_pct": 9.96
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "2395",
+    "stock_name": "研華",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 776.0,
+    "prev_close_price": 706.0,
+    "change_pct": 9.92
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "2464",
+    "stock_name": "盟立",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 198.5,
+    "prev_close_price": 180.5,
+    "change_pct": 9.97
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "2465",
+    "stock_name": "麗臺",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 112.5,
+    "prev_close_price": 102.5,
+    "change_pct": 9.76
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "2524",
+    "stock_name": "京城",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 32.0,
+    "prev_close_price": 29.1,
+    "change_pct": 9.97
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "3018",
+    "stock_name": "隆銘綠能",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 7.46,
+    "prev_close_price": 6.79,
+    "change_pct": 9.87
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "3040",
+    "stock_name": "遠見",
+    "market": "TWSE",
+    "limit_type": "DOWN",
+    "close_price": 15.75,
+    "prev_close_price": 17.5,
+    "change_pct": -10.0
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "3607",
+    "stock_name": "谷崧",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 11.4,
+    "prev_close_price": 10.4,
+    "change_pct": 9.62
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4169",
+    "stock_name": "泰宗",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 116.0,
+    "prev_close_price": 105.5,
+    "change_pct": 9.95
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4526",
+    "stock_name": "東台",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 40.15,
+    "prev_close_price": 36.5,
+    "change_pct": 10.0
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4540",
+    "stock_name": "全球傳動",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 63.1,
+    "prev_close_price": 57.4,
+    "change_pct": 9.93
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4562",
+    "stock_name": "穎漢",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 30.3,
+    "prev_close_price": 27.55,
+    "change_pct": 9.98
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4566",
+    "stock_name": "時碩工業",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 75.9,
+    "prev_close_price": 69.0,
+    "change_pct": 10.0
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4571",
+    "stock_name": "鈞興-KY",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 201.0,
+    "prev_close_price": 183.0,
+    "change_pct": 9.84
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4576",
+    "stock_name": "大銀微系統",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 288.0,
+    "prev_close_price": 262.0,
+    "change_pct": 9.92
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4585",
+    "stock_name": "達明",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 256.0,
+    "prev_close_price": 233.0,
+    "change_pct": 9.87
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4912",
+    "stock_name": "聯德控股-KY",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 84.9,
+    "prev_close_price": 77.2,
+    "change_pct": 9.97
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "5258",
+    "stock_name": "虹堡",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 56.9,
+    "prev_close_price": 51.8,
+    "change_pct": 9.85
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6166",
+    "stock_name": "凌華",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 127.0,
+    "prev_close_price": 115.5,
+    "change_pct": 9.96
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6206",
+    "stock_name": "飛捷",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 129.0,
+    "prev_close_price": 117.5,
+    "change_pct": 9.79
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6215",
+    "stock_name": "和椿",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 90.4,
+    "prev_close_price": 82.2,
+    "change_pct": 9.98
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6794",
+    "stock_name": "向榮生技",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 79.3,
+    "prev_close_price": 72.1,
+    "change_pct": 9.99
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "8374",
+    "stock_name": "羅昇",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 74.3,
+    "prev_close_price": 67.6,
+    "change_pct": 9.91
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "9906",
+    "stock_name": "欣巴巴",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 29.7,
+    "prev_close_price": 27.0,
+    "change_pct": 10.0
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "9921",
+    "stock_name": "巨大",
+    "market": "TWSE",
+    "limit_type": "UP",
+    "close_price": 93.3,
+    "prev_close_price": 84.9,
+    "change_pct": 9.89
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "3147",
+    "stock_name": "大綜",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 396.5,
+    "prev_close_price": 360.5,
+    "change_pct": 9.99
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "3259",
+    "stock_name": "鑫創",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 8.34,
+    "prev_close_price": 7.59,
+    "change_pct": 9.88
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "3441",
+    "stock_name": "聯一光",
+    "market": "TPEX",
+    "limit_type": "DOWN",
+    "close_price": 144.0,
+    "prev_close_price": 159.5,
+    "change_pct": -9.72
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "3467",
+    "stock_name": "台灣精材",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 51.8,
+    "prev_close_price": 47.15,
+    "change_pct": 9.86
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "3552",
+    "stock_name": "同致",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 32.2,
+    "prev_close_price": 29.3,
+    "change_pct": 9.9
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "3558",
+    "stock_name": "神準",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 108.5,
+    "prev_close_price": 98.8,
+    "change_pct": 9.82
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4198",
+    "stock_name": "欣大健康",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 84.2,
+    "prev_close_price": 76.6,
+    "change_pct": 9.92
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4430",
+    "stock_name": "耀億",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 25.3,
+    "prev_close_price": 23.0,
+    "change_pct": 10.0
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4534",
+    "stock_name": "慶騰",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 26.95,
+    "prev_close_price": 24.5,
+    "change_pct": 10.0
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4561",
+    "stock_name": "健椿",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 49.3,
+    "prev_close_price": 44.85,
+    "change_pct": 9.92
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "4577",
+    "stock_name": "達航科技",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 106.0,
+    "prev_close_price": 96.8,
+    "change_pct": 9.5
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "5403",
+    "stock_name": "中菲",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 101.0,
+    "prev_close_price": 92.1,
+    "change_pct": 9.66
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "5475",
+    "stock_name": "德宏",
+    "market": "TPEX",
+    "limit_type": "DOWN",
+    "close_price": 152.5,
+    "prev_close_price": 169.0,
+    "change_pct": -9.76
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6223",
+    "stock_name": "旺矽",
+    "market": "TPEX",
+    "limit_type": "DOWN",
+    "close_price": 3745.0,
+    "prev_close_price": 4160.0,
+    "change_pct": -9.98
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6535",
+    "stock_name": "順藥",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 75.9,
+    "prev_close_price": 69.0,
+    "change_pct": 10.0
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6609",
+    "stock_name": "瀧澤科",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 45.0,
+    "prev_close_price": 40.95,
+    "change_pct": 9.89
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6620",
+    "stock_name": "漢達",
+    "market": "TPEX",
+    "limit_type": "DOWN",
+    "close_price": 89.9,
+    "prev_close_price": 99.8,
+    "change_pct": -9.92
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6732",
+    "stock_name": "昇佳電子",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 117.5,
+    "prev_close_price": 107.0,
+    "change_pct": 9.81
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "6907",
+    "stock_name": "雅特力-KY",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 117.0,
+    "prev_close_price": 106.5,
+    "change_pct": 9.86
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "7819",
+    "stock_name": "精誠金融",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 45.35,
+    "prev_close_price": 41.25,
+    "change_pct": 9.94
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "7820",
+    "stock_name": "立盈",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 79.7,
+    "prev_close_price": 72.5,
+    "change_pct": 9.93
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "7825",
+    "stock_name": "和亞智慧",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 38.5,
+    "prev_close_price": 35.0,
+    "change_pct": 10.0
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "7848",
+    "stock_name": "騏億鑫",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 233.0,
+    "prev_close_price": 212.0,
+    "change_pct": 9.91
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "8076",
+    "stock_name": "伍豐",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 19.25,
+    "prev_close_price": 17.5,
+    "change_pct": 10.0
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "8234",
+    "stock_name": "新漢",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 78.4,
+    "prev_close_price": 71.3,
+    "change_pct": 9.96
+  },
+  {
+    "trade_date": "2026-12-18",
+    "stock_id": "8272",
+    "stock_name": "全景軟體",
+    "market": "TPEX",
+    "limit_type": "UP",
+    "close_price": 166.0,
+    "prev_close_price": 151.0,
+    "change_pct": 9.93
+  }
+]
