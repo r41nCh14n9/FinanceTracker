@@ -1,0 +1,352 @@
+[
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2330",
+    "component_name": "台積電",
+    "holding_shares": 9000000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2454",
+    "component_name": "聯發科",
+    "holding_shares": 2180000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3017",
+    "component_name": "奇鋐",
+    "holding_shares": 3000000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3653",
+    "component_name": "健策",
+    "holding_shares": 1280000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2383",
+    "component_name": "台光電",
+    "holding_shares": 1620000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3443",
+    "component_name": "創意",
+    "holding_shares": 845000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3037",
+    "component_name": "欣興",
+    "holding_shares": 7620000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6669",
+    "component_name": "緯穎",
+    "holding_shares": 2380956
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3711",
+    "component_name": "日月光投控",
+    "holding_shares": 6650000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6223",
+    "component_name": "旺矽",
+    "holding_shares": 1000000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2345",
+    "component_name": "智邦",
+    "holding_shares": 1620000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "1303",
+    "component_name": "南亞",
+    "holding_shares": 13100000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "8996",
+    "component_name": "高力",
+    "holding_shares": 1880000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "5274",
+    "component_name": "信驊",
+    "holding_shares": 195500
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2327",
+    "component_name": "國巨*",
+    "holding_shares": 5700000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3008",
+    "component_name": "大立光",
+    "holding_shares": 450000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3661",
+    "component_name": "世芯-KY",
+    "holding_shares": 360000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2408",
+    "component_name": "南亞科",
+    "holding_shares": 2800000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2313",
+    "component_name": "華通",
+    "holding_shares": 4500000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2317",
+    "component_name": "鴻海",
+    "holding_shares": 3400000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2882",
+    "component_name": "國泰金",
+    "holding_shares": 7300000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "1560",
+    "component_name": "中砂",
+    "holding_shares": 1100000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6805",
+    "component_name": "富世達",
+    "holding_shares": 410000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6515",
+    "component_name": "穎崴",
+    "holding_shares": 170000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2360",
+    "component_name": "致茂",
+    "holding_shares": 500000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3036",
+    "component_name": "文曄",
+    "holding_shares": 2700000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3189",
+    "component_name": "景碩",
+    "holding_shares": 1000000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2049",
+    "component_name": "上銀",
+    "holding_shares": 1000000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3044",
+    "component_name": "健鼎",
+    "holding_shares": 700000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2891",
+    "component_name": "中信金",
+    "holding_shares": 5500000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2379",
+    "component_name": "瑞昱",
+    "holding_shares": 250000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "1519",
+    "component_name": "華城",
+    "holding_shares": 200000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2881",
+    "component_name": "富邦金",
+    "holding_shares": 1000000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2883",
+    "component_name": "凱基金",
+    "holding_shares": 4000000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2368",
+    "component_name": "金像電",
+    "holding_shares": 150000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6285",
+    "component_name": "啟碁",
+    "holding_shares": 350000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "8069",
+    "component_name": "元太",
+    "holding_shares": 700000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6187",
+    "component_name": "萬潤",
+    "holding_shares": 100000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2395",
+    "component_name": "研華",
+    "holding_shares": 80000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2455",
+    "component_name": "全新",
+    "holding_shares": 200000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "1717",
+    "component_name": "長興",
+    "holding_shares": 900000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "5347",
+    "component_name": "世界",
+    "holding_shares": 300000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6271",
+    "component_name": "同欣電",
+    "holding_shares": 100000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "3533",
+    "component_name": "嘉澤",
+    "holding_shares": 5000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6278",
+    "component_name": "台表科",
+    "holding_shares": 1000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "8299",
+    "component_name": "群聯",
+    "holding_shares": 1000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6196",
+    "component_name": "帆宣",
+    "holding_shares": 1000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "6239",
+    "component_name": "力成",
+    "holding_shares": 1000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2303",
+    "component_name": "聯電",
+    "holding_shares": 1000
+  },
+  {
+    "snapshot_date": "2026-12-21",
+    "etf_id": "00403A",
+    "component_stock_id": "2301",
+    "component_name": "光寶科",
+    "holding_shares": 1000
+  }
+]

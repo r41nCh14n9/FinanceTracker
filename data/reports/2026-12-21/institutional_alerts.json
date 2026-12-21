@@ -1,0 +1,114 @@
+[
+  {
+    "scope": "MARKET",
+    "trigger_type": "MARKET_FOREIGN",
+    "stock_id": null,
+    "estimated_amount": 50558666200,
+    "market_cap_tier": null,
+    "volume_ratio_pct": null
+  },
+  {
+    "scope": "MARKET",
+    "trigger_type": "MARKET_TRUST",
+    "stock_id": null,
+    "estimated_amount": 4180039564,
+    "market_cap_tier": null,
+    "volume_ratio_pct": null
+  },
+  {
+    "scope": "MARKET",
+    "trigger_type": "MARKET_DEALER",
+    "stock_id": null,
+    "estimated_amount": 9781972811,
+    "market_cap_tier": null,
+    "volume_ratio_pct": null
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_AND_AMOUNT",
+    "stock_id": "2330",
+    "estimated_amount": 19633137990,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 31.012334505201704
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "3711",
+    "estimated_amount": 2254669280,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 23.292216789105225
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "5483",
+    "estimated_amount": 257886000,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 29.434575507893832
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_AND_AMOUNT",
+    "stock_id": "2454",
+    "estimated_amount": 8832022130,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 24.01666244346191
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "3008",
+    "estimated_amount": 1438329425,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 31.540089274629736
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "6409",
+    "estimated_amount": 63421560,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 23.0445591891375
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2882",
+    "estimated_amount": 736736198,
+    "market_cap_tier": null,
+    "volume_ratio_pct": 23.98721389402235
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2634",
+    "estimated_amount": 183686702,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 33.20539620134005
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2313",
+    "estimated_amount": -2464182000,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 26.754167177634603
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "6285",
+    "estimated_amount": 4147340673,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 30.249472934615973
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2317",
+    "estimated_amount": 1920612720,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 25.25127048626503
+  }
+]
