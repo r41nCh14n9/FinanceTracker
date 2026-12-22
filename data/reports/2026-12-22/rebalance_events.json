@@ -1,0 +1,402 @@
+[
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "2618",
+    "component_name": "長榮航",
+    "event_type": "REBALANCE",
+    "prev_shares": 136717000,
+    "curr_shares": 109377000,
+    "change_pct": -19.997513111024965
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "2851",
+    "component_name": "中再保",
+    "event_type": "REBALANCE",
+    "prev_shares": 16980000,
+    "curr_shares": 22640000,
+    "change_pct": 33.33333333333333
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "2451",
+    "component_name": "創見",
+    "event_type": "REBALANCE",
+    "prev_shares": 4430000,
+    "curr_shares": 9640000,
+    "change_pct": 117.60722347629797
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "2548",
+    "component_name": "華固",
+    "event_type": "REBALANCE",
+    "prev_shares": 10990000,
+    "curr_shares": 14920000,
+    "change_pct": 35.75978161965423
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "3293",
+    "component_name": "鈊象",
+    "event_type": "REBALANCE",
+    "prev_shares": 6253000,
+    "curr_shares": 5003000,
+    "change_pct": -19.990404605789223
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "4763",
+    "component_name": "材料*-KY",
+    "event_type": "REBALANCE",
+    "prev_shares": 20427000,
+    "curr_shares": 16347000,
+    "change_pct": -19.973564400058745
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "2891",
+    "component_name": "中信金",
+    "event_type": "REBALANCE",
+    "prev_shares": 633953000,
+    "curr_shares": 507163000,
+    "change_pct": -19.99990535575981
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "8926",
+    "component_name": "台汽電",
+    "event_type": "REBALANCE",
+    "prev_shares": 16080000,
+    "curr_shares": 21440000,
+    "change_pct": 33.33333333333333
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "3260",
+    "component_name": "威剛",
+    "event_type": "REBALANCE",
+    "prev_shares": 9570000,
+    "curr_shares": 12760000,
+    "change_pct": 33.33333333333333
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "2376",
+    "component_name": "技嘉",
+    "event_type": "REBALANCE",
+    "prev_shares": 16500000,
+    "curr_shares": 22000000,
+    "change_pct": 33.33333333333333
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "2379",
+    "component_name": "瑞昱",
+    "event_type": "REBALANCE",
+    "prev_shares": 11719000,
+    "curr_shares": 9379000,
+    "change_pct": -19.967574025087465
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "4915",
+    "component_name": "致伸",
+    "event_type": "REBALANCE",
+    "prev_shares": 16445000,
+    "curr_shares": 13165000,
+    "change_pct": -19.945272119185162
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "3702",
+    "component_name": "大聯大",
+    "event_type": "REBALANCE",
+    "prev_shares": 45000000,
+    "curr_shares": 60000000,
+    "change_pct": 33.33333333333333
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "6890",
+    "component_name": "來億-KY",
+    "event_type": "REBALANCE",
+    "prev_shares": 7388000,
+    "curr_shares": 5918000,
+    "change_pct": -19.89713048186248
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "2211",
+    "component_name": "長榮鋼",
+    "event_type": "REBALANCE",
+    "prev_shares": 11776000,
+    "curr_shares": 9426000,
+    "change_pct": -19.955842391304348
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "2105",
+    "component_name": "正新",
+    "event_type": "REBALANCE",
+    "prev_shares": 135758000,
+    "curr_shares": 151738000,
+    "change_pct": 11.770945358652897
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00919",
+    "component_stock_id": "3036",
+    "component_name": "文曄",
+    "event_type": "REBALANCE",
+    "prev_shares": 28850000,
+    "curr_shares": 40600000,
+    "change_pct": 40.72790294627383
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00981A",
+    "component_stock_id": "3596",
+    "component_name": "智易",
+    "event_type": "ADDITION",
+    "prev_shares": 0,
+    "curr_shares": 300000,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00981A",
+    "component_stock_id": "6271",
+    "component_name": "同欣電",
+    "event_type": "REBALANCE",
+    "prev_shares": 3510000,
+    "curr_shares": 4010000,
+    "change_pct": 14.245014245014245
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00981A",
+    "component_stock_id": "1319",
+    "component_name": "東陽",
+    "event_type": "ADDITION",
+    "prev_shares": 0,
+    "curr_shares": 800000,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00981A",
+    "component_stock_id": "1590",
+    "component_name": "亞德客-KY",
+    "event_type": "REBALANCE",
+    "prev_shares": 158000,
+    "curr_shares": 208000,
+    "change_pct": 31.645569620253166
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00981A",
+    "component_stock_id": "2303",
+    "component_name": "聯電",
+    "event_type": "REBALANCE",
+    "prev_shares": 60392000,
+    "curr_shares": 44024000,
+    "change_pct": -27.10292754007153
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00981A",
+    "component_stock_id": "3264",
+    "component_name": "欣銓",
+    "event_type": "REBALANCE",
+    "prev_shares": 3460000,
+    "curr_shares": 3114000,
+    "change_pct": -10.0
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00981A",
+    "component_stock_id": "3189",
+    "component_name": "景碩",
+    "event_type": "DELETION",
+    "prev_shares": 1000,
+    "curr_shares": 0,
+    "change_pct": null
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00991A",
+    "component_stock_id": "6669",
+    "component_name": "緯穎科技",
+    "event_type": "REBALANCE",
+    "prev_shares": 100000,
+    "curr_shares": 1000,
+    "change_pct": -99.0
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00991A",
+    "component_stock_id": "2313",
+    "component_name": "華通電腦",
+    "event_type": "REBALANCE",
+    "prev_shares": 4500000,
+    "curr_shares": 5500000,
+    "change_pct": 22.22222222222222
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00991A",
+    "component_stock_id": "3529",
+    "component_name": "力旺電子",
+    "event_type": "REBALANCE",
+    "prev_shares": 300000,
+    "curr_shares": 350000,
+    "change_pct": 16.666666666666664
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00985A",
+    "component_stock_id": "1402",
+    "component_name": "遠東新世紀",
+    "event_type": "REBALANCE",
+    "prev_shares": 14141000,
+    "curr_shares": 18177000,
+    "change_pct": 28.541121561417153
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00985A",
+    "component_stock_id": "6526",
+    "component_name": "達發科技",
+    "event_type": "REBALANCE",
+    "prev_shares": 415000,
+    "curr_shares": 280000,
+    "change_pct": -32.53012048192771
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00985A",
+    "component_stock_id": "6531",
+    "component_name": "愛普科技",
+    "event_type": "REBALANCE",
+    "prev_shares": 1579000,
+    "curr_shares": 2427000,
+    "change_pct": 53.70487650411653
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00985A",
+    "component_stock_id": "6285",
+    "component_name": "啟碁科技",
+    "event_type": "REBALANCE",
+    "prev_shares": 1857000,
+    "curr_shares": 2587000,
+    "change_pct": 39.31071620893915
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00985A",
+    "component_stock_id": "1802",
+    "component_name": "台灣玻璃工業",
+    "event_type": "REBALANCE",
+    "prev_shares": 6945000,
+    "curr_shares": 8854000,
+    "change_pct": 27.487401007919367
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00985A",
+    "component_stock_id": "7750",
+    "component_name": "新代科技",
+    "event_type": "REBALANCE",
+    "prev_shares": 80000,
+    "curr_shares": 231000,
+    "change_pct": 188.75
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00985A",
+    "component_stock_id": "3105",
+    "component_name": "穩懋半導體",
+    "event_type": "REBALANCE",
+    "prev_shares": 536000,
+    "curr_shares": 247000,
+    "change_pct": -53.917910447761194
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00985A",
+    "component_stock_id": "3036",
+    "component_name": "文曄科技",
+    "event_type": "REBALANCE",
+    "prev_shares": 7876000,
+    "curr_shares": 4658000,
+    "change_pct": -40.85830370746572
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00403A",
+    "component_stock_id": "2891",
+    "component_name": "中信金",
+    "event_type": "REBALANCE",
+    "prev_shares": 5500000,
+    "curr_shares": 7500000,
+    "change_pct": 36.36363636363637
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00403A",
+    "component_stock_id": "2379",
+    "component_name": "瑞昱",
+    "event_type": "REBALANCE",
+    "prev_shares": 250000,
+    "curr_shares": 400000,
+    "change_pct": 60.0
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00403A",
+    "component_stock_id": "2881",
+    "component_name": "富邦金",
+    "event_type": "REBALANCE",
+    "prev_shares": 1000000,
+    "curr_shares": 1300000,
+    "change_pct": 30.0
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00403A",
+    "component_stock_id": "2408",
+    "component_name": "南亞科",
+    "event_type": "REBALANCE",
+    "prev_shares": 2800000,
+    "curr_shares": 2250000,
+    "change_pct": -19.642857142857142
+  },
+  {
+    "event_date": "2026-12-22",
+    "etf_id": "00403A",
+    "component_stock_id": "3189",
+    "component_name": "景碩",
+    "event_type": "REBALANCE",
+    "prev_shares": 1000000,
+    "curr_shares": 490000,
+    "change_pct": -51.0
+  }
+]
