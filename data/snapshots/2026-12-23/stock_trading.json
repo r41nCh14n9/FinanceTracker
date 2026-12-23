@@ -1,0 +1,284 @@
+[
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2330",
+    "trading_volume": 26016548,
+    "close_price": 2065.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3711",
+    "trading_volume": 16132671,
+    "close_price": 496.5
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3680",
+    "trading_volume": 617248,
+    "close_price": 362.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "6488",
+    "trading_volume": 6597401,
+    "close_price": 516.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "5483",
+    "trading_volume": 3719973,
+    "close_price": 143.5
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3532",
+    "trading_volume": 2695581,
+    "close_price": 181.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2454",
+    "trading_volume": 8788093,
+    "close_price": 3510.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3661",
+    "trading_volume": 3154084,
+    "close_price": 4200.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3529",
+    "trading_volume": 3741571,
+    "close_price": 3785.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3008",
+    "trading_volume": 1276768,
+    "close_price": 3845.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3406",
+    "trading_volume": 2652194,
+    "close_price": 655.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3019",
+    "trading_volume": 3020693,
+    "close_price": 123.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2345",
+    "trading_volume": 7176729,
+    "close_price": 1495.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3081",
+    "trading_volume": 3151559,
+    "close_price": 1345.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3363",
+    "trading_volume": 1368811,
+    "close_price": 215.5
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2308",
+    "trading_volume": 11587980,
+    "close_price": 990.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2301",
+    "trading_volume": 13110043,
+    "close_price": 201.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "6409",
+    "trading_volume": 385508,
+    "close_price": 808.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2327",
+    "trading_volume": 19239818,
+    "close_price": 319.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2492",
+    "trading_volume": 11524045,
+    "close_price": 205.5
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3026",
+    "trading_volume": 8849168,
+    "close_price": 301.5
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2881",
+    "trading_volume": 19212882,
+    "close_price": 125.5
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2882",
+    "trading_volume": 23176714,
+    "close_price": 94.2
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2891",
+    "trading_volume": 211224126,
+    "close_price": 55.2
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3037",
+    "trading_volume": 31429080,
+    "close_price": 532.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "8046",
+    "trading_volume": 10802805,
+    "close_price": 445.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3189",
+    "trading_volume": 25345978,
+    "close_price": 354.5
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2634",
+    "trading_volume": 25245013,
+    "close_price": 56.9
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2645",
+    "trading_volume": 6174213,
+    "close_price": 178.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "8222",
+    "trading_volume": 372352,
+    "close_price": 32.35
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2313",
+    "trading_volume": 41385964,
+    "close_price": 171.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "6285",
+    "trading_volume": 69739148,
+    "close_price": 282.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3491",
+    "trading_volume": 4195497,
+    "close_price": 1525.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2317",
+    "trading_volume": 29075069,
+    "close_price": 219.5
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2382",
+    "trading_volume": 21389793,
+    "close_price": 289.5
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "6669",
+    "trading_volume": 6675249,
+    "close_price": 1545.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2357",
+    "trading_volume": 2407262,
+    "close_price": 781.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2324",
+    "trading_volume": 26002529,
+    "close_price": 25.95
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2356",
+    "trading_volume": 7075580,
+    "close_price": 39.8
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2049",
+    "trading_volume": 19204423,
+    "close_price": 379.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2359",
+    "trading_volume": 8944564,
+    "close_price": 111.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "2464",
+    "trading_volume": 24687062,
+    "close_price": 176.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "6188",
+    "trading_volume": 1126229,
+    "close_price": 51.6
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3017",
+    "trading_volume": 2784010,
+    "close_price": 2115.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3324",
+    "trading_volume": 3030838,
+    "close_price": 759.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "3376",
+    "trading_volume": 1184342,
+    "close_price": 80.0
+  },
+  {
+    "trade_date": "2026-12-23",
+    "stock_id": "8996",
+    "trading_volume": 2210820,
+    "close_price": 1135.0
+  }
+]
