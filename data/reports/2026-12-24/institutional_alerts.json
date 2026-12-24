@@ -1,0 +1,74 @@
+[
+  {
+    "scope": "MARKET",
+    "trigger_type": "MARKET_FOREIGN",
+    "stock_id": null,
+    "estimated_amount": 25299859370,
+    "market_cap_tier": null,
+    "volume_ratio_pct": null
+  },
+  {
+    "scope": "MARKET",
+    "trigger_type": "MARKET_TRUST",
+    "stock_id": null,
+    "estimated_amount": -4989672547,
+    "market_cap_tier": null,
+    "volume_ratio_pct": null
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_AND_AMOUNT",
+    "stock_id": "2330",
+    "estimated_amount": 8060068280,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 25.55182911174788
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "6409",
+    "estimated_amount": -76378584,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 29.850998779470945
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "8222",
+    "estimated_amount": -2119885,
+    "market_cap_tier": "SMALL",
+    "volume_ratio_pct": 22.5405436329922
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2317",
+    "estimated_amount": 1405360125,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 25.74986564488066
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "2382",
+    "estimated_amount": 2263150584,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 41.66192284976225
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "VOLUME_RATIO",
+    "stock_id": "6669",
+    "estimated_amount": 3533966925,
+    "market_cap_tier": "LARGE",
+    "volume_ratio_pct": 29.99030283250538
+  },
+  {
+    "scope": "STOCK",
+    "trigger_type": "TIERED_AMOUNT",
+    "stock_id": "2464",
+    "estimated_amount": -952733853,
+    "market_cap_tier": "MID",
+    "volume_ratio_pct": 11.70744966943531
+  }
+]
